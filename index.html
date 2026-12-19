@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Мой первый движок</title>
+  <style>
+    body {
+      background: #101827;
+      color: white;
+      font-family: sans-serif;
+      text-align: center;
+    }
+    canvas {
+      display: block;
+      width: 100%;
+      max-width: 520px;
+      height: auto;
+      margin: 16px auto;
+      background: #22314a;
+      touch-action: none;
+    }
+  </style>
+</head>
+<body>
+  <h1>Мой первый движок</h1>
+  <p>Нажми на игровое поле</p>
+  <canvas id="screen" width="360" height="360"></canvas>
+
+  <script src="engine.js"></script>
+  <script src="game.js"></script>
+  
+  <link rel="manifest" href="./manifest.json">
+<meta name="theme-color" content="#172033">
+</body>
+</html>

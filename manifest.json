@@ -1,0 +1,9 @@
+{
+  "name": "Собери звёзды",
+  "short_name": "Звёзды",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#172033",
+  "theme_color": "#172033"
+}
